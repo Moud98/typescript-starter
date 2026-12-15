@@ -28,8 +28,30 @@
 ## Project setup
 
 ```bash
-$ npm install
+npm install
 ```
+
+## Configuration
+
+Copy `.env.example` to `.env`, then set the PostgreSQL connection URL and a
+random `JWT_SECRET` containing at least 32 bytes. Keep `.env` out of version
+control. The application validates both values at startup and applies pending
+database migrations; schema synchronization is disabled.
+
+```env
+DATABASE_URL=postgresql://user:password@localhost:5432/document_backend
+JWT_SECRET=replace-this-with-a-random-secret-at-least-32-bytes-long
+PORT=3000
+```
+
+Authentication endpoints:
+
+- `POST /auth/register` with `{ "email": "...", "password": "..." }`
+- `POST /auth/sign-in` with the same shape
+- `GET /auth/me` with `Authorization: Bearer <accessToken>`
+
+New passwords must be at least 12 characters. Access tokens expire after 15
+minutes; sign in again to issue another token.
 
 ## Compile and run the project
 
