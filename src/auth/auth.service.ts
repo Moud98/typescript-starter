@@ -3,7 +3,7 @@ import {
   TokenService,
 } from '@nestjs/authentication';
 import { Injectable, UnauthorizedException } from '@nestjs/common';
-import { normalizeEmail } from '../~utils/normalize-email.js';
+import { normalizeEmail } from '../utils/normalize-email.js';
 import { UsersRepository } from '../users/users.repository.js';
 
 @Injectable()

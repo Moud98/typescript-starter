@@ -6,7 +6,7 @@ import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { AuthModule } from './auth/auth.module.js';
 import { CreateUsers1797310152000 } from './database/migrations/1797310152000-create-users.js';
-import { validateEnvironment } from './~utils/validate-environment.js';
+import { validateEnvironment } from './utils/validate-environment.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 

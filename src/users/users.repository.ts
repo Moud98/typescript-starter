@@ -1,7 +1,7 @@
 import { ConflictException, Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { isPostgresUniqueViolation } from '../~utils/postgres-errors.js';
+import { isPostgresUniqueViolation } from '../utils/postgres-errors.js';
 import { User, type PublicUser } from './user.entity.js';
 
 export interface UserCredentials {
